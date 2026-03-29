@@ -1,0 +1,1038 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="RAYTECH — Full-Stack Developer · Database Admin · Graphic Designer · Data Specialist. Available for hire." />
+  <meta name="author" content="RAYTECH" />
+  <meta property="og:title" content="RAYTECH — Code. Create. Innovate." />
+  <meta property="og:description" content="Full-Stack Developer · Database Admin · Graphic Designer · Data Specialist" />
+  <meta property="og:image" content="assets/images/profile.jpg" />
+  <title>RAYTECH | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800;900&family=Exo+2:wght@300;400;500;600&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800;900&family=Exo+2:wght@300;400;500;600&display=swap" />
+    <style>
+      #loader{display:none!important}
+    </style>
+  </noscript>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <!-- ── Email icon tooltip styles ── -->
+  <style>
+    /* Shared email icon behaviour for both hero socials & footer socials */
+    a.email-social-link {
+      position: relative;
+    }
+    a.email-social-link::after {
+      content: "raymond.kasozi@studmc.kiu.ac.ug";
+      position: absolute;
+      bottom: calc(100% + 10px);
+      left: 50%;
+      transform: translateX(-50%) translateY(6px);
+      background: #1e293b;
+      color: #cbd5e1;
+      font-size: 0.72rem;
+      font-weight: 400;
+      padding: 5px 11px;
+      border-radius: 8px;
+      border: 1px solid #334155;
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 999;
+    }
+    /* little arrow */
+    a.email-social-link::before {
+      content: "";
+      position: absolute;
+      bottom: calc(100% + 4px);
+      left: 50%;
+      transform: translateX(-50%) translateY(6px);
+      border: 6px solid transparent;
+      border-top-color: #334155;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 999;
+    }
+    a.email-social-link:hover::after,
+    a.email-social-link:hover::before {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+    /* mobile: allow tooltip to wrap */
+    @media (max-width: 480px) {
+      a.email-social-link::after {
+        font-size: 0.65rem;
+        white-space: normal;
+        max-width: 88vw;
+        text-align: center;
+        left: 0;
+        transform: translateX(-30%) translateY(6px);
+      }
+      a.email-social-link:hover::after {
+        transform: translateX(-30%) translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <img loading="eager" fetchpriority="high" decoding="async" src="assets/images/logo.jpg" alt="RAYTECH Logo" class="loader-logo-img" />
+      <p class="loader-sub">Code. Create. Innovate.</p>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-wrap">
+      <a href="#home" class="nav-logo-img-wrap" aria-label="RAYTECH Home">
+        <img loading="eager" fetchpriority="high" decoding="async" src="assets/images/logo.jpg" alt="RAYTECH" class="nav-logo-img" />
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#wiki">Wiki</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <a href="assets/cv/RAYTECH-CV.pdf" download class="nav-cv" aria-label="Download CV">
+            <i class="fas fa-download"></i>&nbsp;Resume
+          </a>
+        </li>
+      </ul>
+      <div class="nav-right">
+        <button id="theme-toggle" aria-label="Toggle theme"><i class="fas fa-moon" id="theme-icon"></i></button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+    <div class="hero-wrap">
+
+      <div class="hero-left">
+        <div class="hero-chip">
+          <span class="chip-dot"></span>
+          Available for Work
+        </div>
+        <h1 class="hero-title">
+          <span class="ht-white">RAY</span><span class="ht-blue">TECH</span>
+        </h1>
+        <div class="hero-role">
+          <span id="typed"></span><span class="cursor">_</span>
+        </div>
+        <p class="hero-bio">
+          A results-driven IT professional with a Bachelor's degree in Information Technology,
+          specialising in full-stack development, database administration, graphic design and
+          data collection. I build solutions that are clean, fast and purposeful.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary"><i class="fas fa-eye"></i> View My Work</a>
+          <a href="assets/cv/RAYTECH-CV.pdf" download class="btn btn-outline"><i class="fas fa-download"></i> Download CV</a>
+          <a href="#contact" class="btn btn-ghost"><i class="fas fa-paper-plane"></i> Hire Me</a>
+        </div>
+        <div class="hero-pills">
+          <span><i class="fas fa-code"></i> Web Dev</span>
+          <span><i class="fas fa-mobile-alt"></i> Flutter</span>
+          <span><i class="fas fa-database"></i> DB Admin</span>
+          <span><i class="fas fa-paint-brush"></i> Design</span>
+          <span><i class="fas fa-chart-bar"></i> Data</span>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/RAYTECHsudo" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://upwork.com/your-profile" target="_blank" rel="noopener noreferrer" aria-label="Upwork" title="Upwork"><i class="fas fa-briefcase"></i></a>
+          <a href="https://fiverr.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="Fiverr" title="Fiverr"><i class="fas fa-dollar-sign"></i></a>
+          <!-- ✅ FIXED: email now goes to raymond.kasozi@studmc.kiu.ac.ug -->
+          <a href="/cdn-cgi/l/email-protection#2b594a524644454f05404a584451426b585f5e4f46480540425e054a48055e4c" aria-label="Email Kasozi Raymond" title="Email" class="email-social-link">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="reel-scene">
+          <div class="reel-carousel" id="reel-carousel">
+            <div class="reel-card" style="--i:0"><img loading="eager" fetchpriority="high" decoding="async" src="assets/images/photos/photo7.jpg" alt="RAYTECH" /></div>
+            <div class="reel-card" style="--i:1"><img loading="eager" fetchpriority="high" decoding="async" src="assets/images/photos/photo5.jpg" alt="RAYTECH" /></div>
+            <div class="reel-card" style="--i:2"><img loading="eager" fetchpriority="high" decoding="async" src="assets/images/photos/photo8.jpg" alt="RAYTECH" /></div>
+            <div class="reel-card" style="--i:3"><img loading="eager" fetchpriority="high" decoding="async" src="assets/images/photos/photo4.jpg" alt="RAYTECH" /></div>
+            <div class="reel-card" style="--i:4"><img loading="eager" fetchpriority="high" decoding="async" src="assets/images/photos/photo3.jpg" alt="RAYTECH" /></div>
+            <div class="reel-card" style="--i:5"><img loading="eager" fetchpriority="high" decoding="async" src="assets/images/photos/photo1.jpg" alt="RAYTECH" /></div>
+          </div>
+          <div class="reel-badge-1"><i class="fas fa-check-circle"></i> Available</div>
+          <div class="reel-badge-2">BIT Graduate</div>
+        </div>
+      </div>
+
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down"><i class="fas fa-chevron-down"></i></a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">01 — About</span>
+        <h2>The Person Behind RAYTECH</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-left">
+          <p>
+            My name is <strong>KASOZI RAYMOND</strong>, a passionate IT professional
+            who recently completed a Bachelor of Information Technology. I go by <strong>RAYTECH</strong>,
+            my personal brand that represents my drive to deliver innovative tech solutions.
+          </p>
+          <p>
+            Over the years I have developed expertise across five disciplines:
+            <strong>web development</strong>, <strong>mobile (Flutter)</strong>,
+            <strong>database administration</strong>, <strong>graphic design</strong>,
+            and <strong>data collection & analysis</strong>. I don't just write code -
+            I architect solutions from design to deployment.
+          </p>
+          <p>
+            When I'm not building, I'm learning. I believe technology should solve
+            real problems, and that's what every RAYTECH project sets out to do.
+          </p>
+
+          <div class="about-details">
+            <div class="ad-item"><i class="fas fa-user"></i><div><span></span><strong>KASOZI RAYMOND</strong></div></div>
+            <div class="ad-item"><i class="fas fa-map-marker-alt"></i><div><span>Location</span><strong>KAMPALA, UGANDA</strong></div></div>
+            <div class="ad-item"><i class="fas fa-graduation-cap"></i><div><span>Degree</span><strong>Bachelor of Information Technology</strong></div></div>
+            <div class="ad-item"><i class="fas fa-university"></i><div><span>University</span><strong>KAMPALA INTERNATIONAL UNIVERSITY</strong></div></div>
+            <div class="ad-item"><i class="fas fa-calendar-check"></i><div><span>Graduated</span><strong>May, 2026</strong></div></div>
+            <div class="ad-item"><i class="fas fa-envelope"></i><div><span>Email</span><strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="4b392a322624252f65202a382431220b383f3e2f26286520223e652a28653e2c">[email&#160;protected]</a></strong></div></div>
+            <div class="ad-item"><i class="fas fa-phone"></i><div><span>Phone</span><strong>+256 777 439 939 | +256 756 014 689</strong></div></div>
+            <div class="ad-item"><i class="fas fa-circle" style="color:var(--green)"></i><div><span>Status</span><strong class="status-open">Open to Opportunities</strong></div></div>
+          </div>
+
+          <div class="about-btns">
+            <a href="assets/cv/RAYTECH-CV.pdf" download class="btn btn-primary"><i class="fas fa-file-pdf"></i> Download CV</a>
+            <a href="#contact" class="btn btn-outline"><i class="fas fa-comments"></i> Let's Talk</a>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <div class="stats-grid">
+            <div class="stat-box"><div class="sb-icon"><i class="fas fa-code"></i></div><h3>3+</h3><p>Years in Tech</p></div>
+            <div class="stat-box"><div class="sb-icon"><i class="fas fa-folder-open"></i></div><h3>5+</h3><p>Projects Done</p></div>
+            <div class="stat-box"><div class="sb-icon"><i class="fas fa-tools"></i></div><h3>5</h3><p>Disciplines</p></div>
+            <div class="stat-box"><div class="sb-icon"><i class="fas fa-trophy"></i></div><h3>100%</h3><p>Commitment</p></div>
+          </div>
+          <div class="about-quote">
+            <i class="fas fa-quote-left"></i>
+            <p>"I don't just write code — I build experiences that matter."</p>
+            <span>— RAYTECH</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- WIKIPEDIA SECTION -->
+  <section id="wiki" class="section wiki-section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">01c — Wiki</span>
+        <h2>RAYTECH — Wikipedia</h2>
+      </div>
+      <div class="wiki-wrap">
+        <div class="wiki-card">
+          <div class="wiki-card-header">
+            <span class="wiki-card-title">RAYTECH</span>
+            <span class="wiki-card-sub">From the RAYTECH Portfolio Encyclopedia</span>
+          </div>
+          <div class="wiki-body">
+
+            <!-- LEFT: article -->
+            <div class="wiki-content">
+              <div class="wiki-toc">
+                <div class="wiki-toc-title">Contents</div>
+                <ol class="wiki-toc-list">
+                  <li><a href="#wiki-overview">Overview</a></li>
+                  <li><a href="#wiki-education">Background &amp; Education</a></li>
+                  <li><a href="#wiki-skills">Technical Skills</a></li>
+                  <li><a href="#wiki-services">Services Offered</a></li>
+                  <li><a href="#wiki-projects">Notable Projects</a></li>
+                  <li><a href="#wiki-philosophy">Philosophy &amp; Approach</a></li>
+                  <li><a href="#wiki-contact">Contact &amp; Availability</a></li>
+                </ol>
+              </div>
+
+              <div class="wiki-article-section" id="wiki-overview">
+                <h3 class="wiki-h3"><span class="wiki-h3-num">1</span> Overview</h3>
+                <div class="wiki-rule"></div>
+                <p class="wiki-p"><b>RAYTECH</b> is the personal brand and professional identity of <b>Kasozi Raymond</b>, a Ugandan Information Technology professional based in Kampala, Uganda. The brand, whose motto is <i>"Code. Create. Innovate."</i>, represents a multidisciplinary approach to technology spanning full-stack web development, mobile application development, database administration, graphic design, and data collection and analysis.</p>
+                <p class="wiki-p">RAYTECH was established during Kasozi Raymond's undergraduate studies at Kampala International University (KIU), where he pursued a Bachelor of Information Technology. The brand reflects a commitment to delivering clean, fast and purposeful technology solutions to individuals, businesses and organisations across Uganda and beyond.</p>
+              </div>
+
+              <div class="wiki-article-section" id="wiki-education">
+                <h3 class="wiki-h3"><span class="wiki-h3-num">2</span> Background &amp; Education</h3>
+                <div class="wiki-rule"></div>
+                <p class="wiki-p">Kasozi Raymond completed his Uganda Advanced Certificate of Education (UACE) at <b>Nganwa High School, Kabwohe</b> between 2019 and 2021. He then enrolled at <b>Kampala International University</b> in 2023 to pursue a Bachelor of Information Technology, graduating in <b>May 2026</b>.</p>
+                <p class="wiki-p">During his studies, Raymond developed expertise across five core IT disciplines, undertaking both academic coursework and practical real-world projects. His academic background provided a strong foundation in systems architecture, software engineering, database management, and human-computer interaction.</p>
+              </div>
+
+              <div class="wiki-article-section" id="wiki-skills">
+                <h3 class="wiki-h3"><span class="wiki-h3-num">3</span> Technical Skills</h3>
+                <div class="wiki-rule"></div>
+                <p class="wiki-p">RAYTECH's technical skill set spans five primary domains:</p>
+                <ul class="wiki-ul">
+                  <li><b>Languages:</b> HTML &amp; CSS (90%), JavaScript (78%), Dart/Flutter (72%), Python (62%)</li>
+                  <li><b>Databases:</b> MySQL (85%), PostgreSQL (72%), Firebase (68%), advanced SQL queries (85%)</li>
+                  <li><b>Design Tools:</b> Canva (92%), Photoshop (75%), Figma (70%), Illustrator (62%)</li>
+                  <li><b>Data Tools:</b> Google Sheets (88%), Microsoft Excel (82%), survey design and data cleaning</li>
+                  <li><b>Developer Tools:</b> VS Code (92%), Git &amp; GitHub (82%), Android Studio (72%), MS Office (88%)</li>
+                </ul>
+              </div>
+
+              <div class="wiki-article-section" id="wiki-services">
+                <h3 class="wiki-h3"><span class="wiki-h3-num">4</span> Services Offered</h3>
+                <div class="wiki-rule"></div>
+                <p class="wiki-p">Under the RAYTECH brand, Kasozi Raymond offers professional services across five disciplines:</p>
+                <ul class="wiki-ul">
+                  <li><b>Web Development:</b> Responsive, modern websites and single-page applications. Includes REST APIs and performance optimisation.</li>
+                  <li><b>Mobile Development:</b> Cross-platform mobile apps using Flutter and Dart for Android and iOS.</li>
+                  <li><b>Database Administration:</b> Schema design, query optimisation, and data security using MySQL and PostgreSQL.</li>
+                  <li><b>Graphic Design:</b> Logos, branding, UI/UX mockups, social media graphics, and print materials.</li>
+                  <li><b>Data Collection &amp; Analysis:</b> Survey design, data gathering, cleaning and reporting.</li>
+                </ul>
+              </div>
+
+              <div class="wiki-article-section" id="wiki-projects">
+                <h3 class="wiki-h3"><span class="wiki-h3-num">5</span> Notable Projects</h3>
+                <div class="wiki-rule"></div>
+                <p class="wiki-p">RAYTECH has undertaken multiple projects spanning web, mobile, design and data domains including full-stack web applications, Flutter mobile apps, database-driven systems, and graphic design deliverables. A full listing is available in the <a href="#projects" class="wiki-link">Projects section</a> of this portfolio.</p>
+              </div>
+
+              <div class="wiki-article-section" id="wiki-philosophy">
+                <h3 class="wiki-h3"><span class="wiki-h3-num">6</span> Philosophy &amp; Approach</h3>
+                <div class="wiki-rule"></div>
+                <p class="wiki-p">The RAYTECH philosophy is grounded in one principle: <i>"Technology should solve real problems."</i> Every project is approached with an emphasis on clean code, user-centred design, and purposeful functionality. RAYTECH does not simply write code — it architects complete solutions from design through to deployment.</p>
+                <p class="wiki-p">Raymond describes his approach as continuously learning: <i>"When I'm not building, I'm learning."</i> This commitment to growth ensures RAYTECH stays current with evolving technologies and industry best practices.</p>
+              </div>
+
+              <div class="wiki-article-section" id="wiki-contact">
+                <h3 class="wiki-h3"><span class="wiki-h3-num">7</span> Contact &amp; Availability</h3>
+                <div class="wiki-rule"></div>
+                <p class="wiki-p">RAYTECH is currently <b>open to opportunities</b> including freelance projects, full-time employment, contracts, and collaborative engagements. Kasozi Raymond is based in <b>Kampala, Uganda</b> and is reachable within 24 hours.</p>
+                <ul class="wiki-ul">
+                  <li><b>Email:</b> raymond.kasozi@studmc.kiu.ac.ug</li>
+                  <li><b>Phone:</b> +256 777 439 939 | +256 756 014 689</li>
+                  <li><b>Location:</b> Kampala, Uganda</li>
+                </ul>
+                <p class="wiki-p">For project enquiries, visit the <a href="#contact" class="wiki-link">Contact section</a> of this portfolio.</p>
+              </div>
+
+              <div class="wiki-footer-note">
+                <i class="fas fa-info-circle"></i>&nbsp;
+                This article is part of the RAYTECH Portfolio — last updated March 2026.
+              </div>
+            </div>
+
+            <!-- RIGHT: infobox -->
+            <div class="wiki-sidebar">
+              <div class="wiki-infobox">
+                <div class="wiki-infobox-header">RAYTECH</div>
+                <div class="wiki-infobox-img">
+                  <img loading="lazy" decoding="async" src="assets/images/photos/photo1.jpg" alt="Kasozi Raymond" onerror="this.style.display='none'" />
+                  <p class="wiki-img-caption">Kasozi Raymond, founder of RAYTECH</p>
+                </div>
+                <table class="wiki-infobox-table">
+                  <tr><th>Full Name</th><td>Kasozi Raymond</td></tr>
+                  <tr><th>Brand</th><td>RAYTECH</td></tr>
+                  <tr><th>Location</th><td>Kampala, Uganda</td></tr>
+                  <tr><th>Occupation</th><td>Full-Stack Developer · DB Admin · Graphic Designer · Data Specialist</td></tr>
+                  <tr><th>University</th><td>Kampala International University (KIU)</td></tr>
+                  <tr><th>Degree</th><td>Bachelor of Information Technology</td></tr>
+                  <tr><th>Graduated</th><td>May 2026</td></tr>
+                  <tr><th>Status</th><td><span class="wiki-status-badge">Available for hire</span></td></tr>
+                  <tr><th>Motto</th><td><i>Code. Create. Innovate.</i></td></tr>
+                </table>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .wiki-section { background: var(--bg, #0d1b2a); }
+    .wiki-wrap { max-width: 1100px; margin: 0 auto; }
+    .wiki-card { background: #f8f9fa; color: #202122; border: 1px solid #a2a9b1; border-radius: 4px; font-family: Georgia, serif; font-size: 0.95rem; line-height: 1.6; }
+    .wiki-card-header { background: #eaecf0; border-bottom: 1px solid #a2a9b1; padding: 10px 18px; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+    .wiki-card-title { font-size: 1.4rem; font-weight: 700; color: #000; }
+    .wiki-card-sub { font-size: 0.8rem; color: #555; font-style: italic; font-family: sans-serif; }
+    .wiki-body { display: flex; align-items: flex-start; }
+    .wiki-content { flex: 1; padding: 18px 20px; min-width: 0; }
+    .wiki-toc { background: #f8f9fa; border: 1px solid #a2a9b1; display: inline-block; padding: 10px 18px 12px; margin-bottom: 18px; font-family: sans-serif; font-size: 0.88rem; }
+    .wiki-toc-title { font-weight: 700; text-align: center; margin-bottom: 6px; color: #202122; }
+    .wiki-toc-list { margin: 0; padding-left: 22px; color: #202122; }
+    .wiki-toc-list li { margin: 3px 0; }
+    .wiki-toc-list a { color: #0645ad; text-decoration: none; font-size: 0.87rem; }
+    .wiki-toc-list a:hover { text-decoration: underline; }
+    .wiki-article-section { margin-bottom: 20px; }
+    .wiki-h3 { font-size: 1.1rem; font-weight: 700; color: #000; margin: 0 0 4px; display: flex; align-items: center; gap: 8px; }
+    .wiki-h3-num { font-size: 0.85rem; color: #555; font-weight: 400; }
+    .wiki-rule { border: none; border-top: 1px solid #a2a9b1; margin: 4px 0 10px; }
+    .wiki-p { margin: 0 0 10px; color: #202122; text-align: justify; }
+    .wiki-ul { margin: 0 0 10px 22px; color: #202122; }
+    .wiki-ul li { margin: 5px 0; }
+    .wiki-link { color: #0645ad; text-decoration: none; }
+    .wiki-link:hover { text-decoration: underline; }
+    .wiki-footer-note { margin-top: 20px; padding: 8px 12px; background: #eaecf0; border-left: 3px solid #a2a9b1; font-family: sans-serif; font-size: 0.82rem; color: #555; display: flex; align-items: center; gap: 8px; }
+    .wiki-sidebar { width: 260px; min-width: 220px; padding: 14px; border-left: 1px solid #a2a9b1; background: #f8f9fa; }
+    .wiki-infobox { border: 1px solid #a2a9b1; background: #eaecf0; font-family: sans-serif; font-size: 0.83rem; }
+    .wiki-infobox-header { background: #cee0f2; text-align: center; font-weight: 700; font-size: 1rem; padding: 8px; border-bottom: 1px solid #a2a9b1; color: #000; }
+    .wiki-infobox-img { padding: 8px; text-align: center; border-bottom: 1px solid #a2a9b1; }
+    .wiki-infobox-img img { width: 100%; max-height: 200px; object-fit: cover; object-position: top; border: 1px solid #a2a9b1; }
+    .wiki-img-caption { font-size: 0.78rem; color: #555; margin: 5px 0 0; font-style: italic; }
+    .wiki-infobox-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+    .wiki-infobox-table tr { border-top: 1px solid #a2a9b1; }
+    .wiki-infobox-table th { background: #eaecf0; padding: 5px 8px; font-weight: 600; color: #202122; white-space: nowrap; vertical-align: top; width: 40%; }
+    .wiki-infobox-table td { padding: 5px 8px; color: #202122; background: #f8f9fa; vertical-align: top; }
+    .wiki-status-badge { background: #2ECC71; color: #fff; padding: 2px 8px; border-radius: 20px; font-size: 0.78rem; font-weight: 700; }
+    @media (max-width: 768px) {
+      .wiki-body { flex-direction: column-reverse; }
+      .wiki-sidebar { width: 100%; border-left: none; border-bottom: 1px solid #a2a9b1; }
+    }
+  </style>
+
+  <!-- PHOTO SLIDER -->
+  <section id="photos" class="section photo-section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">01b — Gallery</span>
+        <h2>The Face of RAYTECH</h2>
+        <p>Professional shots — swipe or click to browse.</p>
+      </div>
+      <div class="photo-slider-wrap">
+        <button class="ps-nav ps-prev" id="ps-prev" aria-label="Previous photo"><i class="fas fa-chevron-left"></i></button>
+        <div class="photo-slider" id="photo-slider">
+
+          <div class="ps-slide active">
+            <div class="ps-img-frame">
+              <img loading="lazy" decoding="async" src="assets/images/photos/photo1.jpg" alt="RAYTECH" />
+            </div>
+            <div class="ps-info">
+              <div class="ps-badge">Profile</div>
+              <h4>The Person Behind RAYTECH</h4>
+              <p>Passionate IT professional with expertise across web development, mobile apps, database administration, graphic design and data collection.</p>
+              <div class="ps-tags"><span>IT Professional</span><span>BIT Graduate</span></div>
+            </div>
+          </div>
+
+          <div class="ps-slide">
+            <div class="ps-img-frame logo-slide">
+              <img loading="lazy" decoding="async" src="assets/images/photos/photo2.jpg" alt="RAYTECH Logo" class="logo-slide-img" />
+            </div>
+            <div class="ps-info">
+              <div class="ps-badge">Brand</div>
+              <h4>RAYTECH</h4>
+              <p>"For Your IT Needs" — a personal brand dedicated to delivering cutting-edge technology solutions. Code. Create. Innovate.</p>
+              <div class="ps-tags"><span>Full-Stack Dev</span><span>DB Admin</span><span>Designer</span></div>
+            </div>
+          </div>
+
+          <div class="ps-slide">
+            <div class="ps-img-frame">
+              <img loading="lazy" decoding="async" src="assets/images/photos/photo3.jpg" alt="RAYTECH Professional" />
+            </div>
+            <div class="ps-info">
+              <div class="ps-badge">Professional</div>
+              <h4>Ready for Business</h4>
+              <p>Suited up and ready to take on any challenge. RAYTECH brings a professional attitude to every project and client engagement.</p>
+              <div class="ps-tags"><span>Available</span><span>Open to Work</span></div>
+            </div>
+          </div>
+
+          <div class="ps-slide">
+            <div class="ps-img-frame">
+              <img loading="lazy" decoding="async" src="assets/images/photos/photo4.jpg" alt="RAYTECH Headshot" />
+            </div>
+            <div class="ps-info">
+              <div class="ps-badge">Headshot</div>
+              <h4>Sharp. Focused. Driven.</h4>
+              <p>Attention to detail in everything — from a line of code to a pixel in a design. Precision is the RAYTECH standard.</p>
+              <div class="ps-tags"><span>Detail-Oriented</span><span>Problem Solver</span></div>
+            </div>
+          </div>
+
+          <div class="ps-slide">
+            <div class="ps-img-frame">
+              <img loading="lazy" decoding="async" src="assets/images/photos/photo5.jpg" alt="RAYTECH Outdoors" />
+            </div>
+            <div class="ps-info">
+              <div class="ps-badge">Field Ready</div>
+              <h4>Professional On Every Stage</h4>
+              <p>Whether in the office, on-site or remote — RAYTECH delivers quality results in any environment and under any deadline.</p>
+              <div class="ps-tags"><span>Adaptable</span><span>Reliable</span></div>
+            </div>
+          </div>
+
+          <div class="ps-slide">
+            <div class="ps-img-frame">
+              <img loading="lazy" decoding="async" src="assets/images/photos/photo6.jpg" alt="RAYTECH Formal" />
+            </div>
+            <div class="ps-info">
+              <div class="ps-badge">Formal</div>
+              <h4>Always Presenting the Best</h4>
+              <p>Professionalism is not just in the code — it is in the conduct, communication and commitment that RAYTECH brings to every engagement.</p>
+              <div class="ps-tags"><span>Professional</span><span>Committed</span></div>
+            </div>
+          </div>
+
+          <div class="ps-slide">
+            <div class="ps-img-frame">
+              <img loading="lazy" decoding="async" src="assets/images/photos/photo7.jpg" alt="RAYTECH Standing" />
+            </div>
+            <div class="ps-info">
+              <div class="ps-badge">Career</div>
+              <h4>Standing Tall in Tech</h4>
+              <p>Armed with a BIT degree and hands-on experience across six disciplines — RAYTECH is built for the future of technology.</p>
+              <div class="ps-tags"><span>BIT Graduate</span><span>6 Disciplines</span></div>
+            </div>
+          </div>
+
+          <div class="ps-slide">
+            <div class="ps-img-frame">
+              <img loading="lazy" decoding="async" src="assets/images/photos/photo8.jpg" alt="RAYTECH Close" />
+            </div>
+            <div class="ps-info">
+              <div class="ps-badge">Ready</div>
+              <h4>Hire RAYTECH Today</h4>
+              <p>Available for freelance, contracts, full-time roles and internships. Let's build something that makes a real difference together.</p>
+              <div class="ps-tags"><span>Available Now</span><span>Let's Work</span></div>
+            </div>
+          </div>
+
+        </div>
+        <button class="ps-nav ps-next" id="ps-next" aria-label="Next photo"><i class="fas fa-chevron-right"></i></button>
+      </div>
+      <div class="ps-dots" id="ps-dots"></div>
+      <p class="ps-hint">← Auto-slides every 4s · Click arrows or dots to navigate →</p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">02 — Services</span>
+        <h2>What RAYTECH Offers</h2>
+        <p>Five core disciplines — one professional. Ready to deliver on any project.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card sc-featured">
+          <div class="sc-icon"><i class="fas fa-code"></i></div>
+          <h3>Web Development</h3>
+          <p>Responsive, fast and modern websites built with HTML, CSS, JavaScript and modern frameworks. From landing pages to full web apps.</p>
+          <ul class="sc-list">
+            <li>Responsive Design</li><li>Single Page Apps</li>
+            <li>REST APIs</li><li>Performance Optimisation</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="sc-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Mobile Development</h3>
+          <p>Cross-platform mobile applications built with Flutter & Dart that run beautifully on both Android and iOS from a single codebase.</p>
+          <ul class="sc-list">
+            <li>Flutter / Dart</li><li>Android & iOS</li>
+            <li>Firebase Integration</li><li>App Store Ready</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="sc-icon"><i class="fas fa-database"></i></div>
+          <h3>Database Administration</h3>
+          <p>Design, optimise and manage databases that are secure, scalable and fast. From schema design to complex queries and backups.</p>
+          <ul class="sc-list">
+            <li>MySQL / PostgreSQL</li><li>Schema Design</li>
+            <li>Query Optimisation</li><li>Data Security</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="sc-icon"><i class="fas fa-paint-brush"></i></div>
+          <h3>Graphic Design</h3>
+          <p>Creative visual solutions — logos, branding, social media graphics, posters, UI mockups and marketing materials that stand out.</p>
+          <ul class="sc-list">
+            <li>Logo & Branding</li><li>UI/UX Mockups</li>
+            <li>Social Media Graphics</li><li>Print Design</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="sc-icon"><i class="fas fa-chart-bar"></i></div>
+          <h3>Data Collection & Analysis</h3>
+          <p>Structured data gathering, cleaning, and analysis to help organisations make informed decisions backed by real evidence.</p>
+          <ul class="sc-list">
+            <li>Survey Design</li><li>Data Cleaning</li>
+            <li>Excel / Google Sheets</li><li>Reports & Insights</li>
+          </ul>
+        </div>
+        <div class="service-card sc-cta">
+          <i class="fas fa-rocket sc-cta-icon"></i>
+          <h3>Ready to Start?</h3>
+          <p>Have a project in mind? Let's build something amazing together.</p>
+          <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">03 — Skills</span>
+        <h2>Technical Expertise</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-cat">
+          <h4><i class="fas fa-code"></i> Languages</h4>
+          <div class="sb"><div class="sb-info"><span>HTML & CSS</span><span>90%</span></div><div class="bar"><div class="fill" data-w="90"></div></div></div>
+          <div class="sb"><div class="sb-info"><span>JavaScript</span><span>78%</span></div><div class="bar"><div class="fill" data-w="78"></div></div></div>
+          <div class="sb"><div class="sb-info"><span>Dart / Flutter</span><span>72%</span></div><div class="bar"><div class="fill" data-w="72"></div></div></div>
+          <div class="sb"><div class="sb-info"><span>Python</span><span>62%</span></div><div class="bar"><div class="fill" data-w="62"></div></div></div>
+        </div>
+        <div class="skill-cat">
+          <h4><i class="fas fa-database"></i> Database</h4>
+          <div class="sb"><div class="sb-info"><span>MySQL</span><span>85%</span></div><div class="bar"><div class="fill" data-w="85"></div></div></div>
+          <div class="sb"><div class="sb-info"><span>PostgreSQL</span><span>72%</span></div><div class="bar"><div class="fill" data-w="72"></div></div></div>
+          <div class="sb"><div class="sb-info"><span>Firebase</span><span>68%</span></div><div class="bar"><div class="fill" data-w="68"></div></div></div>
+          <div class="sb"><div class="sb-info"><span>SQL Queries</span><span>85%</span></div><div class="bar"><div class="fill" data-w="85"></div></div></div>
+        </div>
+        <div class="skill-cat">
+          <h4><i class="fas fa-paint-brush"></i> Design</h4>
+          <div class="sb"><div class="sb-info"><span>Canva</span><span>92%</span></div><div class="bar"><div class="fill" data-w="92"></div></div></div>
+          <div class="sb"><div class="sb-info"><span>Figma</span><span>70%</span></div><div class="bar"><div class="fill" data-w="70"></div></div></div>
+          <div class="sb"><div class="sb-info"><span>Photoshop</span><span>75%</span></div><div class="bar"><div class="fill" data-w="75"></div></div></div>
+          <div class="sb"><div class="sb-info"><span>Illustrator</span><span>62%</span></div><div class="bar"><div class="fill" data-w="62"></div></div></div>
+        </div>
+        <div class="skill-cat">
+          <h4><i class="fas fa-chart-bar"></i> Data</h4>
+          <div class="sb"><div class="sb-info"><span>Google Sheets</span><span>88%</span></div><div class="bar"><div class="fill" data-w="88"></div></div></div>
+          <div class="sb"><div class="sb-info"><span>Excel</span><span>82%</span></div><div class="bar"><div class="fill" data-w="82"></div></div></div>
+          <div class="sb"><div class="sb-info"><span>Survey Design</span><span>80%</span></div><div class="bar"><div class="fill" data-w="80"></div></div></div>
+          <div class="sb"><div class="sb-info"><span>Data Cleaning</span><span>78%</span></div><div class="bar"><div class="fill" data-w="78"></div></div></div>
+        </div>
+        <div class="skill-cat">
+          <h4><i class="fas fa-wrench"></i> Tools</h4>
+          <div class="sb"><div class="sb-info"><span>Git & GitHub</span><span>82%</span></div><div class="bar"><div class="fill" data-w="82"></div></div></div>
+          <div class="sb"><div class="sb-info"><span>VS Code</span><span>92%</span></div><div class="bar"><div class="fill" data-w="92"></div></div></div>
+          <div class="sb"><div class="sb-info"><span>Android Studio</span><span>72%</span></div><div class="bar"><div class="fill" data-w="72"></div></div></div>
+          <div class="sb"><div class="sb-info"><span>MS Office</span><span>88%</span></div><div class="bar"><div class="fill" data-w="88"></div></div></div>
+        </div>
+        <div class="skill-cat soft">
+          <h4><i class="fas fa-brain"></i> Soft Skills</h4>
+          <div class="tag-cloud">
+            <span>Problem Solving</span><span>Teamwork</span><span>Communication</span>
+            <span>Fast Learner</span><span>Attention to Detail</span><span>Critical Thinking</span>
+            <span>Time Management</span><span>Creativity</span><span>Leadership</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">04 — Projects</span>
+        <h2>Work Done by RAYTECH</h2>
+        <p>Real projects, real solutions. Click to explore.</p>
+      </div>
+      <div class="proj-filters">
+        <button class="pf active" data-f="all">All</button>
+        <button class="pf" data-f="web">Web</button>
+        <button class="pf" data-f="mobile">Mobile</button>
+        <button class="pf" data-f="design">Design</button>
+        <button class="pf" data-f="data">Data</button>
+      </div>
+      <div class="projects-grid">
+
+        <div class="proj-card" data-f="web">
+          <div class="proj-thumb">
+            <img loading="lazy" decoding="async" src="assets/images/projects/project1.png" alt="Project 1"
+              onerror="this.src='https://placehold.co/400x220/0d1b2a/00BFFF?text=Add+Screenshot'" />
+            <div class="proj-hover">
+              <a href="https://github.com/RAYTECHsudo/project1" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://your-demo.com" target="_blank" rel="noopener noreferrer" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <h3><!-- ✏️ Project Title --></h3>
+            <p><!-- ✏️ 1-2 sentences: what it does and the problem it solves --></p>
+          </div>
+        </div>
+
+        <div class="proj-card" data-f="mobile">
+          <div class="proj-thumb">
+            <img loading="lazy" decoding="async" src="assets/images/projects/project2.png" alt="Project 2"
+              onerror="this.src='https://placehold.co/400x220/0d1b2a/00BFFF?text=Add+Screenshot'" />
+            <div class="proj-hover">
+              <a href="https://github.com/RAYTECHsudo/project2" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-tags"><span>Flutter</span><span>Dart</span><span>Firebase</span></div>
+            <h3><!-- ✏️ Project Title --></h3>
+            <p><!-- ✏️ Description --></p>
+          </div>
+        </div>
+
+        <div class="proj-card" data-f="design">
+          <div class="proj-thumb">
+            <img loading="lazy" decoding="async" src="assets/images/projects/project3.png" alt="Project 3"
+              onerror="this.src='https://placehold.co/400x220/0d1b2a/00BFFF?text=Add+Screenshot'" />
+            <div class="proj-hover">
+              <a href="https://github.com/RAYTECHsudo/project3" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-tags"><span>Figma</span><span>Photoshop</span></div>
+            <h3><!-- ✏️ Project Title --></h3>
+            <p><!-- ✏️ Description --></p>
+          </div>
+        </div>
+
+        <div class="proj-card" data-f="data">
+          <div class="proj-thumb">
+            <img loading="lazy" decoding="async" src="assets/images/projects/project4.png" alt="Project 4"
+              onerror="this.src='https://placehold.co/400x220/0d1b2a/00BFFF?text=Add+Screenshot'" />
+            <div class="proj-hover">
+              <a href="https://github.com/RAYTECHsudo/project4" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-tags"><span>MySQL</span><span>Excel</span></div>
+            <h3><!-- ✏️ Project Title --></h3>
+            <p><!-- ✏️ Description --></p>
+          </div>
+        </div>
+
+        <div class="proj-card" data-f="web">
+          <div class="proj-thumb">
+            <img loading="lazy" decoding="async" src="assets/images/projects/project5.png" alt="Project 5"
+              onerror="this.src='https://placehold.co/400x220/0d1b2a/00BFFF?text=Add+Screenshot'" />
+            <div class="proj-hover">
+              <a href="https://github.com/RAYTECHsudo/project5" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-tags"><span>Python</span><span>PostgreSQL</span></div>
+            <h3><!-- ✏️ Project Title --></h3>
+            <p><!-- ✏️ Description --></p>
+          </div>
+        </div>
+
+        <div class="proj-card" data-f="mobile">
+          <div class="proj-thumb">
+            <img loading="lazy" decoding="async" src="assets/images/projects/project6.png" alt="Project 6"
+              onerror="this.src='https://placehold.co/400x220/0d1b2a/00BFFF?text=Add+Screenshot'" />
+            <div class="proj-hover">
+              <a href="https://github.com/RAYTECHsudo/project6" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-tags"><span>Flutter</span><span>Dart</span></div>
+            <h3><!-- ✏️ Project Title --></h3>
+            <p><!-- ✏️ Description --></p>
+          </div>
+        </div>
+
+      </div>
+      <div class="proj-footer">
+        <a href="https://github.com/RAYTECHsudo" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          <i class="fab fa-github"></i> See All on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">05 — Education</span>
+        <h2>Academic Background</h2>
+      </div>
+      <div class="edu-layout">
+        <div class="timeline">
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <span class="tl-date"> 2023 — May 2026 </span>
+              <h3> Bachelor of Information Technology </h3>
+              <p class="tl-school"> KIU, Kampala </p>
+              <p><!-- ✏️ Briefly describe your focus areas, major projects or achievements during your degree --></p>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <span class="tl-date"> 2019 — 2021 </span>
+              <h3> Uganda Advanced Certificate of Education </h3>
+              <p class="tl-school">Nganwa High School, Kabwohe</p>
+              <p><!-- ✏️ Notable grades or achievements --></p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="certs-col">
+          <h3 class="certs-title"><i class="fas fa-certificate"></i> Certifications</h3>
+          <div class="cert-item">
+            <div class="ci-icon"><i class="fas fa-award"></i></div>
+            <div><h4><!-- ✏️ e.g. Google IT Support --></h4><p><!-- ✏️ e.g. Coursera · 2024 --></p></div>
+          </div>
+          <div class="cert-item">
+            <div class="ci-icon"><i class="fas fa-database"></i></div>
+            <div><h4><!-- ✏️ e.g. SQL & Database Design --></h4><p><!-- ✏️ e.g. Oracle Academy · 2024 --></p></div>
+          </div>
+          <div class="cert-item">
+            <div class="ci-icon"><i class="fas fa-paint-brush"></i></div>
+            <div><h4><!-- ✏️ e.g. Graphic Design Certificate --></h4><p><!-- ✏️ e.g. Canva Design School · 2023 --></p></div>
+          </div>
+          <div class="cert-item">
+            <div class="ci-icon"><i class="fas fa-trophy"></i></div>
+            <div><h4><!-- ✏️ Any hackathon / award --></h4><p><!-- ✏️ e.g. University · 2024 --></p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">06 — Contact</span>
+        <h2>Let's Work Together</h2>
+        <p>Available for freelance projects, full-time roles, contracts and collaborations. Reach out — RAYTECH responds fast.</p>
+      </div>
+      <div class="contact-grid">
+
+        <div class="contact-left">
+          <div class="cl-brand">
+            <img loading="eager" fetchpriority="high" decoding="async" src="assets/images/logo.jpg" alt="RAYTECH" class="contact-logo-img" />
+            <p>Code. Create. Innovate.</p>
+          </div>
+          <div class="cl-item"><i class="fas fa-envelope"></i><div><b>Email</b><p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="8efceff7e3e1e0eaa0e5effde1f4e7cefdfafbeae3eda0e5e7fba0efeda0fbe9">[email&#160;protected]</a></p></div></div>
+          <div class="cl-item"><i class="fas fa-phone"></i><div><b>Phone</b><p>+256 777 439 939 | +256 756 014 689</p></div></div>
+          <div class="cl-item"><i class="fas fa-map-marker-alt"></i><div><b>Location</b><p>Kampala, Uganda</p></div></div>
+          <div class="cl-item"><i class="fas fa-clock"></i><div><b>Response Time</b><p>Within 24 hours</p></div></div>
+          <div class="cl-available">
+            <span class="avail-dot"></span>
+            <div><b>Currently Available</b><p>Open to all opportunities</p></div>
+          </div>
+          <div class="cl-socials">
+            <a href="https://github.com/RAYTECHsudo" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://upwork.com/your-profile" target="_blank" rel="noopener noreferrer" aria-label="Upwork"><i class="fas fa-briefcase"></i></a>
+            <a href="https://fiverr.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="Fiverr"><i class="fas fa-dollar-sign"></i></a>
+            <!-- ✅ FIXED: email icon in contact socials -->
+            <a href="/cdn-cgi/l/email-protection#8cfeedf5e1e3e2e8a2e7edffe3f6e5ccfff8f9e8e1efa2e7e5f9a2edefa2f9eb" aria-label="Email Kasozi Raymond" title="Email" class="email-social-link">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <div class="fg"><label for="cf-name">Your Name</label><input id="cf-name" type="text" placeholder="" required /></div>
+            <div class="fg"><label for="cf-email">Your Email</label><input id="cf-email" type="email" placeholder="" required /></div>
+          </div>
+          <div class="fg">
+            <label for="cf-service">Service Needed</label>
+            <select id="cf-service" aria-label="Select a service" title="Select a service">
+              <option value="" disabled selected>Choose a service...</option>
+              <option>Web Development</option>
+              <option>Mobile App (Flutter)</option>
+              <option>Database Administration</option>
+              <option>Graphic Design</option>
+              <option>Data Collection / Analysis</option>
+              <option>Other / General Enquiry</option>
+            </select>
+          </div>
+          <div class="fg"><label for="cf-subject">Subject</label><input id="cf-subject" type="text" placeholder="Project title or subject" /></div>
+          <div class="fg"><label for="cf-msg">Message</label><textarea id="cf-msg" rows="5" placeholder="Describe your project or opportunity..." required></textarea></div>
+          <button type="submit" class="btn btn-primary btn-full"><i class="fas fa-paper-plane"></i> Send Message</button>
+          <p id="form-status"></p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS IN PROGRESS -->
+  <section id="progress" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">07 — In Progress</span>
+        <h2>Currently Building</h2>
+        <p>Live projects RAYTECH is actively working on right now.</p>
+      </div>
+      <div class="progress-grid">
+
+        <div class="prog-card">
+          <div class="prog-header">
+            <div class="prog-icon"><i class="fas fa-globe"></i></div>
+            <div>
+              <h3><!-- ✏️ Project Name --></h3>
+              <span class="prog-type">Web Development</span>
+            </div>
+            <span class="prog-status status-progress">In Progress</span>
+          </div>
+          <p class="prog-desc"><!-- ✏️ Brief description of what you are building --></p>
+          <div class="prog-bar-wrap">
+            <div class="prog-bar-track">
+              <div class="prog-bar-fill" data-percent="65"></div>
+            </div>
+            <span class="prog-percent">65%</span>
+          </div>
+          <div class="prog-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </div>
+
+        <div class="prog-card">
+          <div class="prog-header">
+            <div class="prog-icon"><i class="fas fa-mobile-alt"></i></div>
+            <div>
+              <h3><!-- ✏️ Project Name --></h3>
+              <span class="prog-type">Mobile App</span>
+            </div>
+            <span class="prog-status status-testing">Testing</span>
+          </div>
+          <p class="prog-desc"><!-- ✏️ Brief description --></p>
+          <div class="prog-bar-wrap">
+            <div class="prog-bar-track">
+              <div class="prog-bar-fill" data-percent="85"></div>
+            </div>
+            <span class="prog-percent">85%</span>
+          </div>
+          <div class="prog-stack"><span>Flutter</span><span>Dart</span><span>Firebase</span></div>
+        </div>
+
+        <div class="prog-card">
+          <div class="prog-header">
+            <div class="prog-icon"><i class="fas fa-server"></i></div>
+            <div>
+              <h3><!-- ✏️ Project Name --></h3>
+              <span class="prog-type">System Development</span>
+            </div>
+            <span class="prog-status status-almost">Almost Done</span>
+          </div>
+          <p class="prog-desc"><!-- ✏️ Brief description --></p>
+          <div class="prog-bar-wrap">
+            <div class="prog-bar-track">
+              <div class="prog-bar-fill" data-percent="90"></div>
+            </div>
+            <span class="prog-percent">90%</span>
+          </div>
+          <div class="prog-stack"><span>Python</span><span>MySQL</span><span>Django</span></div>
+        </div>
+
+        <div class="prog-card">
+          <div class="prog-header">
+            <div class="prog-icon"><i class="fas fa-paint-brush"></i></div>
+            <div>
+              <h3><!-- ✏️ Project Name --></h3>
+              <span class="prog-type">Graphic Design</span>
+            </div>
+            <span class="prog-status status-planning">Planning</span>
+          </div>
+          <p class="prog-desc"><!-- ✏️ Brief description --></p>
+          <div class="prog-bar-wrap">
+            <div class="prog-bar-track">
+              <div class="prog-bar-fill" data-percent="30"></div>
+            </div>
+            <span class="prog-percent">30%</span>
+          </div>
+          <div class="prog-stack"><span>Figma</span><span>Photoshop</span><span>Canva</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="ft-brand">
+          <a href="#home" class="nav-logo-img-wrap" aria-label="RAYTECH Home">
+            <img loading="eager" fetchpriority="high" decoding="async" src="assets/images/logo.jpg" alt="RAYTECH" class="nav-logo-img" />
+          </a>
+          <p>Code. Create. Innovate.</p>
+        </div>
+        <ul class="ft-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="ft-socials">
+          <a href="https://github.com/RAYTECHsudo" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://upwork.com" target="_blank" rel="noopener noreferrer" aria-label="Upwork"><i class="fas fa-briefcase"></i></a>
+          <!-- ✅ FIXED: footer email now goes to raymond.kasozi@studmc.kiu.ac.ug -->
+          <a href="/cdn-cgi/l/email-protection#eb998a928684858fc5808a98849182ab989f9e8f8688c580829ec58a88c59e8c" aria-label="Email Kasozi Raymond" title="Email" class="email-social-link">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> <strong>RAYTECH</strong> — All rights reserved.</p>
+        <div class="footer-cv-links">
+          <a href="#cv" class="ft-cv"><i class="fas fa-file-pdf"></i> View CV</a>
+          <a href="assets/cv/RAYTECH-CV.pdf" download class="ft-cv"><i class="fas fa-download"></i> Download CV</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="btt" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+  <script>
+    (function(){
+      const hide = () => {
+        const l = document.getElementById('loader');
+        if (l) l.classList.add('hidden');
+      };
+      window.addEventListener('load', hide);
+      setTimeout(hide, 1500);
+    })();
+  </script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>
